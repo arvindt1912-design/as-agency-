@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+  <title>AS Agency | Digital Solutions</title>
+  <meta name="description" content="AS Web & Mobile App Development Agency - Websites, mobile app design and professional video editing.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Welcome Screen -->
+  <div class="welcome-screen" id="welcomeScreen">
+    <div class="welcome-content">
+      <h1>Welcome 😊</h1>
+      <p>How can I help you?</p>
+      <button id="enterBtn">Explore Agency →</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#home" class="logo">AS<span> AGENCY.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav id="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Home -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">CREATIVE DIGITAL AGENCY</span>
+
+        <h1>We Build Digital <span>Experiences.</span></h1>
+
+        <p>
+          We create professional websites, mobile applications
+          and engaging video content to help businesses grow.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#services" class="btn primary">Explore Services</a>
+          <a href="#contact" class="btn secondary">Let's Talk</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>Creative</strong><small>Design Solutions</small></div>
+          <div><strong>Modern</strong><small>Digital Experiences</small></div>
+          <div><strong>Global</strong><small>Business Vision</small></div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+          alt="Modern professional workspace">
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <span class="eyebrow">WHO WE ARE</span>
+      <h2>About Our <span>Agency</span></h2>
+
+      <p>
+        AS Web & Mobile App Development Agency is a creative
+        digital agency focused on building modern websites,
+        mobile app experiences and engaging visual content.
+        We aim to help businesses establish a strong digital
+        identity through thoughtful design and technology.
+      </p>
+    </section>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+      <span class="eyebrow">WHAT WE DO</span>
+      <h2>Our <span>Services</span></h2>
+      <p class="section-intro">
+        Creative solutions designed to move your business forward.
+      </p>
+
+      <div class="slider-wrap">
+        <button class="slide-arrow prev" id="prevBtn" aria-label="Previous">←</button>
+
+        <div class="slider-window">
+          <div class="service-slider" id="serviceSlider">
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="Website design workspace">
+              <div class="service-content">
+                <span>01 / DEVELOPMENT</span>
+                <h3>Website Design</h3>
+                <p>Modern, responsive and professional business websites.</p>
+                <strong>Starting at $35</strong>
+                <a href="#contact">Get Started →</a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=80" alt="Mobile app design">
+              <div class="service-content">
+                <span>02 / TECHNOLOGY</span>
+                <h3>Mobile App Design</h3>
+                <p>Creative and user-friendly mobile app interfaces.</p>
+                <strong>Starting at $50</strong>
+                <a href="#contact">Get Started →</a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=80" alt="Video editing equipment">
+              <div class="service-content">
+                <span>03 / MEDIA</span>
+                <h3>Video Editing</h3>
+                <p>Professional reels, promotional videos and content editing.</p>
+                <strong>Starting at $10</strong>
+                <a href="#contact">Get Started →</a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=700&q=80" alt="Graphic design workspace">
+              <div class="service-content">
+                <span>04 / CREATIVE</span>
+                <h3>Graphic Design</h3>
+                <p>Creative graphics, social media designs and branding.</p>
+                <strong>Starting at $8</strong>
+                <a href="#contact">Get Started →</a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" alt="Online shopping">
+              <div class="service-content">
+                <span>05 / COMMERCE</span>
+                <h3>E-commerce Website</h3>
+                <p>Modern online stores with attractive product displays.</p>
+                <strong>Starting at $85</strong>
+                <a href="#contact">Get Started →</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <button class="slide-arrow next" id="nextBtn" aria-label="Next">→</button>
+      </div>
+
+      <div class="slider-dots" id="sliderDots"></div>
+      <p class="price-note">Prices are starting estimates. Final cost depends on project requirements.</p>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing section" id="pricing">
+      <span class="eyebrow">SIMPLE PRICING</span>
+      <h2>Choose Your <span>Plan</span></h2>
+
+      <div class="pricing-grid">
+        <article class="price-card">
+          <h3>Starter</h3>
+          <h2>$35</h2>
+          <p>Basic website solution.</p>
+          <a href="#contact" class="btn secondary">Get Started</a>
+        </article>
+
+        <article class="price-card featured">
+          <span class="popular">POPULAR</span>
+          <h3>Business</h3>
+          <h2>$60</h2>
+          <p>Professional business website.</p>
+          <a href="#contact" class="btn primary">Get Started</a>
+        </article>
+
+        <article class="price-card">
+          <h3>E-commerce</h3>
+          <h2>$85</h2>
+          <p>Online store website solution.</p>
+          <a href="#contact" class="btn secondary">Get Started</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+      <span class="eyebrow">OUR WORK</span>
+      <h2>Creative <span>Projects</span></h2>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80" alt="Fashion store">
+          <div><h3>Fashion Website</h3><p>Website design concept</p></div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Restaurant interior">
+          <div><h3>Restaurant Website</h3><p>Business website concept</p></div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=80" alt="Office interior">
+          <div><h3>Business Solutions</h3><p>Digital design concept</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <span class="eyebrow">LET'S CONNECT</span>
+      <h2>Start Your <span>Project</span></h2>
+
+      <p>Tell us about your idea. Let's create something great together.</p>
+
+      <form id="inquiryForm">
+        <input type="text" id="clientName" placeholder="Your Name" required>
+        <input type="email" id="clientEmail" placeholder="Your Email" required>
+
+        <select id="serviceChoice" required>
+          <option value="">Select a Service</option>
+          <option>Website Design</option>
+          <option>Mobile App Design</option>
+          <option>Video Editing</option>
+          <option>Graphic Design</option>
+          <option>E-commerce Website</option>
+          <option>Other</option>
+        </select>
+
+        <textarea id="clientMessage" placeholder="Tell us about your project..." required></textarea>
+
+        <button type="submit" class="btn primary">Send Inquiry →</button>
+      </form>
+
+      <div class="contact-links">
+        <a href="mailto:your-email@example.com">Email Us</a>
+        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+
+      <small>Update the sample email and WhatsApp number before publishing.</small>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">AS<span> AGENCY.</span></a>
+    <p>© 2026 AS Web & Mobile App Development Agency.</p>
+    <a href="#home">Back to Top ↑</a>
+  </footer>
+
+  <!-- Leave Confirmation -->
+  <div class="leave-modal" id="leaveModal">
+    <div class="modal-card">
+      <h2>Leaving So Soon?</h2>
+      <p>Are you sure you want to leave our website?</p>
+      <button id="stayBtn" class="btn secondary">Stay Here</button>
+      <button id="leaveBtn" class="btn primary">Yes, Leave Site</button>
+    </div>
+  </div>
+
+  <!-- Thank You -->
+  <div class="thankyou-screen" id="thankyouScreen">
+    <div>
+      <h1>Thank You! ✨</h1>
+      <p>We hope to see you again.</p>
+      <button id="closeThankYou" class="btn primary">Back to Website</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
